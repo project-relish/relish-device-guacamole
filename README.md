@@ -1,2 +1,5 @@
 # relish-device-guacamole
-Project Relish: OnePlus 7 Pro (guacamole) config
+
+OnePlus 7 Pro (SM8150 / 855) for [Project Relish](https://github.com/project-relish/relish).
+
+Starter only: the guacamole files move over from ios-guacamole in the next pass. `docs/guacamole.md` has the board notes.
