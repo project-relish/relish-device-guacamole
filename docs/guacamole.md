@@ -1,3 +1,7 @@
+> Moved from [ios-guacamole](https://github.com/coreycusick/ios-guacamole) on 2026-12-24, as it was there. In Project Relish
+> the boot image comes from ProjectRelish's `build.sh` (see this repository's README); `tools/`, `shim/` and `xnu/` paths
+> below are the old repository's.
+
 # guacamole: ios-sweet on the OnePlus 7 Pro (SM8150)
 
 Port of ios-sweet (iOS 16.7.16 userland + XNU 8796) to the OnePlus 7 Pro
