@@ -19,7 +19,7 @@ kernel boots iOS on it since 2026-12-24 (relish67).
 |---|---|---|
 | Memory | 8 GB: 5 GB for the OS, 2 GB for the GPU (6 and 12 GB: `build.sh -ram`, not tested) | 12 GB: 8 + 3 |
 | iOS and macOS roots | HFS+ on their own partitions, `ios27` and `macos` (APFS not tested) | APFS in a file on `userdata` |
-| Android from the menu | the menu loads `boot_a` itself | restart into `recovery_b` |
+| Android from the menu | the menu loads `boot_a` itself: Android must be in slot A | restart into `recovery_b` |
 | Video decoder / sensor processor memory | 0x97200000 / 0x97700000 | 0x90e00000 / 0x91300000 |
 | Modem | in the chip | external 5G modem on PCIe |
 | GPU top speed | 585 MHz | 675 MHz |
@@ -30,5 +30,5 @@ The kernel and the programs tell the phones apart by the device tree's `/sweet-b
 ## Building the boot image
 
 In ProjectRelish: `local.conf`, plus `local.guacamole.conf` for this phone's own `STOCK_BOOT`, `SHIM_IMAGE` (relish-shim,
-`BOARD=guacamole`), `RELISH_RESEARCH` (GPU firmware in `gpu/fw/`) and `RELISH_DTB` (`haptics/`). Then
+`BOARD=guacamole`), `RELISH_RESEARCH` (GPU firmware in `gpu/fw/`, or where `mkwlanfw.sh` puts it) and `RELISH_DTB` (`haptics/`). Then
 `./build.sh -device guacamole -os iOS,macOS,Android -bootonly`.
